@@ -1,4 +1,4 @@
-<p align="center"><img src=".github/description/banner.png" alt="FlowGate Bridge: Lets NPCs, menus and other plugins on your game server send players to another server through your proxy."></p>
+<p align="center"><img src=".github/description/banner-v2.png" alt="FlowGate Bridge: Lets NPCs, menus and other plugins on your game server send players to another server through your proxy."></p>
 
 <p align="center">
   <a href="https://modrinth.com/plugin/flowgate-bridge"><img src="https://img.shields.io/modrinth/dt/flowgate-bridge?logo=modrinth&label=Modrinth&color=00AF5C" alt=""></a>
@@ -12,7 +12,7 @@
 
 Commands that only exist on the proxy fail with "Unknown command" when an NPC or a menu runs them on the game server. FlowGate Bridge registers those commands on the game server and asks the proxy to move the player. It runs on the game server and works with FlowGate Lite or any BungeeCord or Velocity proxy that handles `Connect` requests.
 
-![Features](.github/description/h-features.png)
+![Features](.github/description/h-features-v2.png)
 
 - ⌨️ **Server commands on the game server.** Commands such as `/survival` from a simple list in `config.yml`.
 - 🧑‍🤝‍🧑 **Works with NPCs and menus.** Citizens NPCs, menus, signs and other plugins that make a player run a command.
@@ -23,7 +23,7 @@ Commands that only exist on the proxy fail with "Unknown command" when an NPC or
 
 ![How it works](.github/description/how.gif)
 
-![Supported platforms](.github/description/h-platforms.png)
+![Supported platforms](.github/description/h-platforms-v2.png)
 
 | Platform | Versions |
 | --- | --- |
@@ -34,7 +34,7 @@ Commands that only exist on the proxy fail with "Unknown command" when an NPC or
 
 **Not supported:** servers older than 1.21.
 
-![Installation](.github/description/h-install.png)
+![Installation](.github/description/h-install-v2.png)
 
 1. Download `FlowGate-Bridge-1.0.2.jar` from one of the links below.
 2. Put it in the `plugins` folder of each game server and restart.
@@ -42,7 +42,7 @@ Commands that only exist on the proxy fail with "Unknown command" when an NPC or
 
 ➡️ Full setup: **[Install guide](https://darkzmaj.com/docs/flowgate-bridge/install/)**
 
-![Commands](.github/description/h-commands.png)
+![Commands](.github/description/h-commands-v2.png)
 
 | Command | What it does |
 | --- | --- |
@@ -51,11 +51,11 @@ Commands that only exist on the proxy fail with "Unknown command" when an NPC or
 
 🔒 `flowgatebridge.use` (everyone) for route commands, `flowgatebridge.admin` (op) for reload. All commands and permissions: [Commands](https://darkzmaj.com/docs/flowgate-bridge/commands/).
 
-![Privacy](.github/description/h-privacy.png)
+![Privacy](.github/description/h-privacy-v2.png)
 
 FlowGate Bridge opens no network connections of its own. It does not check for updates and sends no statistics. It only sends the target server name to your proxy through the player's own connection.
 
-![Links](.github/description/h-links.png)
+![Links](.github/description/h-links-v2.png)
 
 | | |
 | --- | --- |
@@ -65,6 +65,6 @@ FlowGate Bridge opens no network connections of its own. It does not check for u
 | 🐛 **Issues** | [github.com/darkzmaj/FlowGate-Bridge/issues](https://github.com/darkzmaj/FlowGate-Bridge/issues) |
 | 💻 **Source code** | [github.com/darkzmaj/FlowGate-Bridge](https://github.com/darkzmaj/FlowGate-Bridge) |
 
-[![Need help, found a bug or have an idea? Join our Discord: darkzmaj.com/discord](.github/description/discord.png)](https://darkzmaj.com/discord)
+[![Need help, found a bug or have an idea? Join our Discord: darkzmaj.com/discord](.github/description/discord-v2.png)](https://darkzmaj.com/discord)
 
 <p align="center">Free and open source under the MIT licence. Made by DarkZmaj.</p>
