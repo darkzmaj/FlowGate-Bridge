@@ -27,16 +27,16 @@ Commands that only exist on the proxy fail with "Unknown command" when an NPC or
 
 | Platform | Versions |
 | --- | --- |
-| **Paper** | 1.21 and newer (tested on Paper 26.3 behind BungeeCord and Velocity) |
+| **Paper** | 1.21 and newer, including 26.4 (tested on Paper 26.3 and Paper 26.4 build 70 behind BungeeCord and Velocity) |
 | **Spigot, Purpur and Folia** | 1.21 and newer. Folia from 1.0.2. Plain Spigot was not tested |
 | **Proxy** | BungeeCord, Waterfall, or Velocity with its BungeeCord plugin message channel on. FlowGate Lite is optional |
-| **Java** | 21 or newer. Paper 26.3 needs Java 25 |
+| **Java** | 21 or newer. Paper 26.3 and 26.4 need Java 25 |
 
 **Not supported:** servers older than 1.21.
 
 ![Installation](.github/description/h-install-v2.png)
 
-1. Download `FlowGate-Bridge-1.0.2.jar` from one of the links below.
+1. Download `FlowGate-Bridge-1.0.3.jar` from one of the links below.
 2. Put it in the `plugins` folder of each game server and restart.
 3. List your commands and target servers under `slash-servers` in `config.yml`. With FlowGate Lite, also allow those targets in its `plugin-messages.allowed-connect-servers`.
 
